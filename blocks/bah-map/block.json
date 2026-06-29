@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "militarycalc/bah-map",
+	"version": "1.0.0",
+	"title": "MilitaryCalc BAH Map",
+	"category": "embed",
+	"icon": "location-alt",
+	"description": "Embed the free 2026 BAH-by-state map from militarycalc.com.",
+	"textdomain": "militarycalc-bah-map",
+	"supports": {
+		"html": false,
+		"align": ["wide", "full"]
+	},
+	"attributes": {
+		"state": { "type": "string", "default": "" },
+		"grade": { "type": "string", "default": "E-5" },
+		"deps": { "type": "boolean", "default": true },
+		"height": { "type": "number", "default": 560 }
+	}
+}
